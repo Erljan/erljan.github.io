@@ -1,5 +1,8 @@
 # Computer Science ePortfolio
-Welcome to my CS 499 ePortfolio at SNHU
+
+**Erljan Rodrigo**
+Bachelor of Science in Computer Science
+Southern New Hampshire University
 
 ## About
 
@@ -7,6 +10,32 @@ This portfolio documents my work in software engineering, algorithms and data st
 
 ## Featured Project
 
-Travlr Getaways: A Full-Stack Web Application
+Travlr Getaways is a full-stack web application originally
+developed during my CS 465 Full Stack Development course.
+The application uses MongoDB, Express.js, Angular, and Node.js
+(MEAN stack).
 
-Project enhancements and documentation will be added throughout CS 499.
+Throughout CS 499, I enhanced this application across three
+categories of computer science to demonstrate my technical
+knowledge, problem-solving abilities, and understanding of
+software development and security principles.
+
+[View Enhanced Source Code](https://github.com/Erljan/CS499-Travlr-Getaways)
+
+## Enhancement One: Software Design and Engineering
+This enhancement focused on improving the application's functionality and security through customer registration,
+authentication, personalized favorites, and role-based
+authorization.
+
+## Enhancement Two: Data Structures and Algorithms
+This enhancement focused on improving the application's
+search functionality, price-range filtering, and sorting
+through MongoDB queries while considering performance,
+efficiency, and scalability.
+
+## Enhancement Three: Databases
+This enhancement focused on implementing a customer review
+and rating system using MongoDB document relationships,
+compound unique indexes, aggregation pipelines, and
+authenticated database operations.
+
