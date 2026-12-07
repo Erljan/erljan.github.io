@@ -42,3 +42,12 @@ compound unique indexes, aggregation pipelines, and
 authenticated database operations.
 [View Enhancement Narrative (PDF)](enhancement-three-narrative.pdf)
 
+## Code Review
+
+This code review evaluates the original Travlr Getaways application,
+identifies areas for improvement, and explains the planned enhancements
+across software design and engineering, data structures and algorithms,
+and databases.
+
+[Watch Code Review Video](https://youtu.be/rNnRI_xg81k)
+
