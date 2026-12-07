@@ -26,16 +26,19 @@ software development and security principles.
 This enhancement focused on improving the application's functionality and security through customer registration,
 authentication, personalized favorites, and role-based
 authorization.
+[View Enhancement Narrative (PDF)](enhancement-one-narrative.pdf)
 
 ## Enhancement Two: Data Structures and Algorithms
 This enhancement focused on improving the application's
 search functionality, price-range filtering, and sorting
 through MongoDB queries while considering performance,
 efficiency, and scalability.
+[View Enhancement Narrative (PDF)](enhancement-two-narrative.pdf)
 
 ## Enhancement Three: Databases
 This enhancement focused on implementing a customer review
 and rating system using MongoDB document relationships,
 compound unique indexes, aggregation pipelines, and
 authenticated database operations.
+[View Enhancement Narrative (PDF)](enhancement-three-narrative.pdf)
 
