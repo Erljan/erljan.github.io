@@ -51,3 +51,7 @@ and databases.
 
 [Watch Code Review Video](https://youtu.be/rNnRI_xg81k)
 
+## Source Code
+- [View Original Source Code](https://github.com/Erljan/CS456-FullStack-Travlr/tree/module7)
+- [View Enhanced Source Code](https://github.com/Erljan/CS499-Travlr-Getaways)
+  
