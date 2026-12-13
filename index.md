@@ -4,9 +4,11 @@
 Bachelor of Science in Computer Science
 Southern New Hampshire University
 
-## About
+## Professional Self-Assessment
 
-This portfolio documents my work in software engineering, algorithms and data structures, and databases.
+My professional self-assessment reflects on my academic journey, technical competencies, professional experiences, and growth throughout the Computer Science program at Southern New Hampshire University.
+
+[Read My Professional Self-Assessment](self-assessment.html)
 
 ## Featured Project
 
